@@ -1,5 +1,5 @@
 # DNS Switch - TV channels: Zattoo Switzerland (Ultimate)
-# updated: 2026-11-09
+# updated: 2026-11-30
 # source: https://zattoo.com/ch/en/channels
 #
 # Updated automatically every week from Zattoo's channel page.
@@ -140,7 +140,7 @@ France Info | HD
 Euronews [fr] | HD
 Italia 1 | Full HD
 Rai Tre | Full HD
-TeleBielingue | HD
+TB2 | HD
 Cielo | SD
 Rete 4 | Full HD
 K2 | HD
@@ -255,6 +255,20 @@ KTO | SD
 GOD TV | SD
 Arirang TV | HD
 SONLife | SD
+BBC One London | Full HD
+BBC Three | Full HD
+BBC Red Button 1 | Full HD
+BBC Scotland | HD
+BBC Alba | HD
+DMAX UK | SD
+Quest | HD
+Quest Red | SD
+TRUE CRIME | SD
+Great! Mystery | SD
+Great! action | SD
+Great! TV | SD
+E4 Extra | SD
+5ACTION | SD
 Bauer, ledig, sucht... | HD
 Zeno True Crime | HD
 All Christmas | Full HD
@@ -274,11 +288,13 @@ Fabella | HD
 ARD Plus Lindenstraße | Full HD
 Telenovela ZDF | Full HD
 Auf Achse | HD
+BBC Series | HD
 Beverly Hills 90210 | HD
 Big Brother Classics | HD
 Familie Dr. Kleist | Full HD
 Tempora TV | HD
 Top Filme | HD
+Top Gear | HD
 Andromeda | HD
 Top Sci-Fi | HD
 Serien+ | HD
@@ -291,11 +307,15 @@ KultKrimi | Full HD
 CRIME TIME | HD
 Top True Crime | HD
 ARD Plus Zoo | HD
+BBC Earth | HD
+BBC History | HD
+BBC Lifestyle | HD
 Curiosity Now | HD
 Spiegel TV | HD
 Spiegel TV action+crime | HD
 Spiegel TV Konflikte | Full HD
 Terra Mater Wild | Full HD
+Destination 360 | HD
 time2Rlx | HD
 One TERRA | HD
 Royalworld | HD
@@ -336,10 +356,9 @@ Niederbayern TV | HD
 München TV | HD
 a.tv Sat | HD
 Lilo.TV | Full HD
-Canal B D | HD
 regioTVplus | HD
+Canal B D | HD
 Canal B F | HD
-Network-TV | HD
 Red Bull TV | HD
 Höhenrausch | HD
 Rally.TV FAST+ | HD
@@ -354,7 +373,6 @@ Asharq News | HD
 Al Aoula Inter | HD
 Al Masriyah | HD
 Oman TV | HD
-Dubai TV | HD
 Qatar TV | HD
 ntv | Full HD
 Schlager Deluxe | SD
@@ -366,6 +384,7 @@ Stimmungsgarten TV | SD
 Radiofreccia | HD
 Radio Italia TV | HD
 Radionorba TV | HD
+Network-TV | HD
 Fashion TV Secrets | HD
 Hope TV | HD
 Current Time TV | HD
@@ -378,20 +397,6 @@ TV SLO2 | HD
 RTS Svet | HD
 RTSH Sat | HD
 RTCG Sat | HD
-BBC One London | Full HD
-BBC Three | Full HD
-BBC Red Button 1 | Full HD
-BBC Scotland | HD
-BBC Alba | HD
-DMAX UK | SD
-Quest | HD
-Quest Red | SD
-TRUE CRIME | SD
-Great! Mystery | SD
-Great! action | SD
-Great! TV | SD
-E4 Extra | SD
-5ACTION | SD
 CANAL+ en clair | HD
 TFX | Full HD
 Homicide | HD
@@ -402,6 +407,7 @@ Y'a que la veritè qui compte | HD
 LCP | HD
 DISCOVERY TURBO | HD
 27 Twentyseven | HD
+L'ispettore Derrick | HD
 wedo Film al Femminile | HD
 Discovery Channel Italy | HD
 Sportitalia Solocalcio | HD
